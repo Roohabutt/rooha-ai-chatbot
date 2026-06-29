@@ -39,7 +39,7 @@ function ChatBox({
             🗑 Clear
           </button>
 
-          <a href="/Rooha-CV.pdf" download className="download-btn">
+          <a href="/Rooha_Ibrar_Butt_CV.pdf" download className="download-btn">
             📄 CV
           </a>
 

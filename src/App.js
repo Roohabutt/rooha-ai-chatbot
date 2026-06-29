@@ -10,7 +10,7 @@ function App() {
     });
   };
 
- const welcomeText = `👋 Welcome to RoohaBot!
+  const welcomeText = `👋 Welcome to RoohaBot!
 
 I am Rooha's personal AI portfolio assistant.
 
@@ -54,7 +54,7 @@ Choose a suggestion below to start.`;
   }, [messages]);
 
   const getGeminiReply = async (userQuestion) => {
-    const response = await fetch("http://localhost:5000/chat", {
+    const response = await fetch("https://rooha-ai-chatbot.onrender.com/chat", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
